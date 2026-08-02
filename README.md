@@ -1,5 +1,5 @@
-# Nathan Thong
+# nathan thong
 
-### IT Grad
+### software / devops engineer
 
 `Python` `Ruby` `HTML` `CSS` `JavaScript`
